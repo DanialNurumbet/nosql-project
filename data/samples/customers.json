@@ -1,0 +1,6 @@
+{
+  "_id": "CU-0042", "fullName": "Amina Saparova",
+  "email": "amina.saparova@example.com", "phone": "+77000000142",
+  "drivingLicense": "KZ00427159",
+  "registeredAt": {"$date": "2026-09-12T08:30:00Z"}
+}

@@ -1,0 +1,6 @@
+{
+  "_id": "MA-00601", "carId": "CAR-015",
+  "serviceType": "oil_change",
+  "serviceDate": {"$date": "2026-12-15T09:00:00Z"},
+  "cost": 28500, "description": "Replaced engine oil and oil filter."
+}
