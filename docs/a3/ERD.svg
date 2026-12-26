@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="707" viewBox="0 0 1120 707">
+<rect x="0" y="0" width="1120" height="707" fill="white" stroke="none" stroke-width="2"/>
+<rect x="2" y="4" width="292" height="232" fill="#FFFFFF" stroke="#90a8b0" stroke-width="2"/>
+<rect x="2" y="4" width="292" height="47" fill="#163448" stroke="none" stroke-width="2"/>
+<text x="18" y="37" fill="#fff" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">Branch</text>
+<text x="17" y="80" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">branchId</text>
+<text x="17" y="114" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">name</text>
+<text x="17" y="148" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">city</text>
+<text x="17" y="182" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">address</text>
+<text x="17" y="216" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">phone</text>
+<rect x="2" y="400" width="292" height="266" fill="#FFFFFF" stroke="#90a8b0" stroke-width="2"/>
+<rect x="2" y="400" width="292" height="47" fill="#163448" stroke="none" stroke-width="2"/>
+<text x="18" y="433" fill="#fff" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">Maintenance</text>
+<text x="17" y="476" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">maintenanceId</text>
+<text x="17" y="510" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">carId</text>
+<text x="17" y="544" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">serviceType</text>
+<text x="17" y="578" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">serviceDate</text>
+<text x="17" y="612" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">cost</text>
+<text x="17" y="646" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">description</text>
+<rect x="814" y="4" width="304" height="266" fill="#FFFFFF" stroke="#90a8b0" stroke-width="2"/>
+<rect x="814" y="4" width="304" height="47" fill="#163448" stroke="none" stroke-width="2"/>
+<text x="830" y="37" fill="#fff" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">Customer</text>
+<text x="829" y="80" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">customerId</text>
+<text x="829" y="114" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">fullName</text>
+<text x="829" y="148" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">email</text>
+<text x="829" y="182" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">phone</text>
+<text x="829" y="216" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">drivingLicense</text>
+<text x="829" y="250" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">registeredAt</text>
+<rect x="814" y="400" width="304" height="300" fill="#FFFFFF" stroke="#90a8b0" stroke-width="2"/>
+<rect x="814" y="400" width="304" height="47" fill="#163448" stroke="none" stroke-width="2"/>
+<text x="830" y="433" fill="#fff" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">Rental</text>
+<text x="829" y="476" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">rentalId</text>
+<text x="829" y="510" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">customerId</text>
+<text x="829" y="544" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">carId</text>
+<text x="829" y="578" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">startDate, endDate</text>
+<text x="829" y="612" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">pricePerDay</text>
+<text x="829" y="646" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">totalPrice</text>
+<text x="829" y="680" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">status</text>
+<rect x="398" y="104" width="312" height="436" fill="#FFFFFF" stroke="#90a8b0" stroke-width="2"/>
+<rect x="398" y="104" width="312" height="47" fill="#163448" stroke="none" stroke-width="2"/>
+<text x="414" y="137" fill="#fff" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">Car</text>
+<text x="413" y="180" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">carId</text>
+<text x="413" y="214" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">branchId</text>
+<text x="413" y="248" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">brand</text>
+<text x="413" y="282" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">model</text>
+<text x="413" y="316" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">year</text>
+<text x="413" y="350" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">category</text>
+<text x="413" y="384" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">transmission</text>
+<text x="413" y="418" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">fuelType</text>
+<text x="413" y="452" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">seats</text>
+<text x="413" y="486" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">pricePerDay</text>
+<text x="413" y="520" fill="#163448" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start">status</text>
+<path d="M294,178 L398,178" stroke="#516977" stroke-width="3" fill="none"/>
+<text x="306" y="168" fill="#00685F" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">1</text>
+<text x="386" y="168" fill="#00685F" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="end">N</text>
+<path d="M294,490 L398,490" stroke="#516977" stroke-width="3" fill="none"/>
+<text x="306" y="480" fill="#00685F" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">N</text>
+<text x="386" y="480" fill="#00685F" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="end">1</text>
+<path d="M710,475 L814,475" stroke="#516977" stroke-width="3" fill="none"/>
+<text x="722" y="465" fill="#00685F" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">1</text>
+<text x="802" y="465" fill="#00685F" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="end">N</text>
+<path d="M968,270 L968,400" stroke="#516977" stroke-width="3" fill="none"/>
+<text x="979" y="298" fill="#00685F" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">1</text>
+<text x="979" y="391" fill="#00685F" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">N</text>
+</svg>
