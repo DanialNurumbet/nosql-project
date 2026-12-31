@@ -1,0 +1,1302 @@
+[
+  {
+    "_id": "CAR-001",
+    "brand": "Kia",
+    "model": "Sportage",
+    "category": "suv",
+    "year": {
+      "$numberInt": "2021"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-002",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "category": "hatchback",
+    "year": {
+      "$numberInt": "2023"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-002",
+      "name": "Astana Central",
+      "city": "Astana"
+    }
+  },
+  {
+    "_id": "CAR-003",
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-003",
+      "name": "Shymkent Central",
+      "city": "Shymkent"
+    }
+  },
+  {
+    "_id": "CAR-004",
+    "brand": "Toyota",
+    "model": "Camry",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2021"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-004",
+      "name": "Karaganda Central",
+      "city": "Karaganda"
+    }
+  },
+  {
+    "_id": "CAR-005",
+    "brand": "Hyundai",
+    "model": "Staria",
+    "category": "van",
+    "year": {
+      "$numberInt": "2025"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "7"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "fuelType": "diesel",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-005",
+      "name": "Aktobe Central",
+      "city": "Aktobe"
+    }
+  },
+  {
+    "_id": "CAR-006",
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "category": "suv",
+    "year": {
+      "$numberInt": "2020"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-007",
+    "brand": "Chevrolet",
+    "model": "Cobalt",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2025"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-002",
+      "name": "Astana Central",
+      "city": "Astana"
+    }
+  },
+  {
+    "_id": "CAR-008",
+    "brand": "Toyota",
+    "model": "Camry",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2022"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-003",
+      "name": "Shymkent Central",
+      "city": "Shymkent"
+    }
+  },
+  {
+    "_id": "CAR-009",
+    "brand": "Toyota",
+    "model": "Camry",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2022"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-004",
+      "name": "Karaganda Central",
+      "city": "Karaganda"
+    }
+  },
+  {
+    "_id": "CAR-010",
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2021"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-005",
+      "name": "Aktobe Central",
+      "city": "Aktobe"
+    }
+  },
+  {
+    "_id": "CAR-011",
+    "brand": "Chevrolet",
+    "model": "Cobalt",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2022"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-012",
+    "brand": "Toyota",
+    "model": "Camry",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2020"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-002",
+      "name": "Astana Central",
+      "city": "Astana"
+    }
+  },
+  {
+    "_id": "CAR-013",
+    "brand": "Kia",
+    "model": "Sportage",
+    "category": "suv",
+    "year": {
+      "$numberInt": "2023"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-003",
+      "name": "Shymkent Central",
+      "city": "Shymkent"
+    }
+  },
+  {
+    "_id": "CAR-014",
+    "brand": "Toyota",
+    "model": "Camry",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-004",
+      "name": "Karaganda Central",
+      "city": "Karaganda"
+    }
+  },
+  {
+    "_id": "CAR-015",
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "category": "sedan",
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-016",
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "category": "suv",
+    "year": {
+      "$numberInt": "2021"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-017",
+    "brand": "Chevrolet",
+    "model": "Cobalt",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-002",
+      "name": "Astana Central",
+      "city": "Astana"
+    }
+  },
+  {
+    "_id": "CAR-018",
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "category": "suv",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-003",
+      "name": "Shymkent Central",
+      "city": "Shymkent"
+    }
+  },
+  {
+    "_id": "CAR-019",
+    "brand": "Toyota",
+    "model": "Camry",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2020"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-004",
+      "name": "Karaganda Central",
+      "city": "Karaganda"
+    }
+  },
+  {
+    "_id": "CAR-020",
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-005",
+      "name": "Aktobe Central",
+      "city": "Aktobe"
+    }
+  },
+  {
+    "_id": "CAR-021",
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "category": "suv",
+    "year": {
+      "$numberInt": "2021"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-022",
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2020"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-002",
+      "name": "Astana Central",
+      "city": "Astana"
+    }
+  },
+  {
+    "_id": "CAR-023",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "category": "hatchback",
+    "year": {
+      "$numberInt": "2022"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-003",
+      "name": "Shymkent Central",
+      "city": "Shymkent"
+    }
+  },
+  {
+    "_id": "CAR-024",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "category": "hatchback",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-004",
+      "name": "Karaganda Central",
+      "city": "Karaganda"
+    }
+  },
+  {
+    "_id": "CAR-025",
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "category": "suv",
+    "year": {
+      "$numberInt": "2021"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-005",
+      "name": "Aktobe Central",
+      "city": "Aktobe"
+    }
+  },
+  {
+    "_id": "CAR-026",
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2023"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-027",
+    "brand": "Hyundai",
+    "model": "Staria",
+    "category": "van",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "7"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "fuelType": "diesel",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-002",
+      "name": "Astana Central",
+      "city": "Astana"
+    }
+  },
+  {
+    "_id": "CAR-028",
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2025"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-003",
+      "name": "Shymkent Central",
+      "city": "Shymkent"
+    }
+  },
+  {
+    "_id": "CAR-029",
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2025"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-004",
+      "name": "Karaganda Central",
+      "city": "Karaganda"
+    }
+  },
+  {
+    "_id": "CAR-030",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "category": "hatchback",
+    "year": {
+      "$numberInt": "2022"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-005",
+      "name": "Aktobe Central",
+      "city": "Aktobe"
+    }
+  },
+  {
+    "_id": "CAR-031",
+    "brand": "Toyota",
+    "model": "Camry",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2023"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-032",
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "category": "suv",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-002",
+      "name": "Astana Central",
+      "city": "Astana"
+    }
+  },
+  {
+    "_id": "CAR-033",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "category": "hatchback",
+    "year": {
+      "$numberInt": "2023"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-003",
+      "name": "Shymkent Central",
+      "city": "Shymkent"
+    }
+  },
+  {
+    "_id": "CAR-034",
+    "brand": "Toyota",
+    "model": "Camry",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2025"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-004",
+      "name": "Karaganda Central",
+      "city": "Karaganda"
+    }
+  },
+  {
+    "_id": "CAR-035",
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2025"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-005",
+      "name": "Aktobe Central",
+      "city": "Aktobe"
+    }
+  },
+  {
+    "_id": "CAR-036",
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2020"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-037",
+    "brand": "Kia",
+    "model": "Sportage",
+    "category": "suv",
+    "year": {
+      "$numberInt": "2020"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-002",
+      "name": "Astana Central",
+      "city": "Astana"
+    }
+  },
+  {
+    "_id": "CAR-038",
+    "brand": "Hyundai",
+    "model": "Staria",
+    "category": "van",
+    "year": {
+      "$numberInt": "2022"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "7"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "fuelType": "diesel",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-003",
+      "name": "Shymkent Central",
+      "city": "Shymkent"
+    }
+  },
+  {
+    "_id": "CAR-039",
+    "brand": "Toyota",
+    "model": "Camry",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2022"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-004",
+      "name": "Karaganda Central",
+      "city": "Karaganda"
+    }
+  },
+  {
+    "_id": "CAR-040",
+    "brand": "Chevrolet",
+    "model": "Cobalt",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2021"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-005",
+      "name": "Aktobe Central",
+      "city": "Aktobe"
+    }
+  },
+  {
+    "_id": "CAR-041",
+    "brand": "Chevrolet",
+    "model": "Cobalt",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2023"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-042",
+    "brand": "Chevrolet",
+    "model": "Cobalt",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-002",
+      "name": "Astana Central",
+      "city": "Astana"
+    }
+  },
+  {
+    "_id": "CAR-043",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "category": "hatchback",
+    "year": {
+      "$numberInt": "2021"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-003",
+      "name": "Shymkent Central",
+      "city": "Shymkent"
+    }
+  },
+  {
+    "_id": "CAR-044",
+    "brand": "Hyundai",
+    "model": "Staria",
+    "category": "van",
+    "year": {
+      "$numberInt": "2025"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "7"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "fuelType": "diesel",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-004",
+      "name": "Karaganda Central",
+      "city": "Karaganda"
+    }
+  },
+  {
+    "_id": "CAR-045",
+    "brand": "Chevrolet",
+    "model": "Cobalt",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2023"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-005",
+      "name": "Aktobe Central",
+      "city": "Aktobe"
+    }
+  },
+  {
+    "_id": "CAR-046",
+    "brand": "Chevrolet",
+    "model": "Cobalt",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2025"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-001",
+      "name": "Almaty Central",
+      "city": "Almaty"
+    }
+  },
+  {
+    "_id": "CAR-047",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "category": "hatchback",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-002",
+      "name": "Astana Central",
+      "city": "Astana"
+    }
+  },
+  {
+    "_id": "CAR-048",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "category": "hatchback",
+    "year": {
+      "$numberInt": "2020"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "fuelType": "petrol",
+    "status": "in_service",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-003",
+      "name": "Shymkent Central",
+      "city": "Shymkent"
+    }
+  },
+  {
+    "_id": "CAR-049",
+    "brand": "Hyundai",
+    "model": "Staria",
+    "category": "van",
+    "year": {
+      "$numberInt": "2025"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "7"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "fuelType": "diesel",
+    "status": "maintenance",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-004",
+      "name": "Karaganda Central",
+      "city": "Karaganda"
+    }
+  },
+  {
+    "_id": "CAR-050",
+    "brand": "Chevrolet",
+    "model": "Cobalt",
+    "category": "sedan",
+    "year": {
+      "$numberInt": "2024"
+    },
+    "transmission": "automatic",
+    "seats": {
+      "$numberInt": "5"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "fuelType": "petrol",
+    "status": "retired",
+    "bookingVersion": {
+      "$numberInt": "0"
+    },
+    "branch": {
+      "branchId": "BR-005",
+      "name": "Aktobe Central",
+      "city": "Aktobe"
+    }
+  }
+]
