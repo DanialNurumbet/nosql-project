@@ -1,0 +1,23 @@
+@startuml
+hide footbox
+actor Customer as U
+participant RentoCar as A
+database MongoDB as D
+U -> A : Book CAR-015 for 13-15 Jan 2027
+A -> D : Start transaction
+A -> D : Check car and increment bookingVersion
+A -> D : Find customer CU-0042
+A -> D : Look for overlapping rentals
+D --> A : Return first match or null
+alt Car available
+  A -> A : Calculate 2 x 20,000 KZT
+  A -> D : Insert confirmed rental
+  A -> D : Commit transaction
+  D --> A : Commit succeeds
+  A --> U : Confirm RE-05002 for 40,000 KZT
+else Dates overlap
+  A -> D : Abort transaction
+  D --> A : Roll back the increment
+  A --> U : Report "Dates taken"
+end
+@enduml
