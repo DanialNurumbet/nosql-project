@@ -20,7 +20,6 @@ def register_customer(db):
     result = db.customers.insert_one({
         "_id": "CU-0152", "fullName": "Alan Lake", "email": "demo152@example.invalid",
         "phone": "+70001000152", "drivingLicense": "DEMO000152",
-        # Fixed historical timestamp for the reproducible demo (same as Q06).
         "registeredAt": datetime(2026, 12, 1, tzinfo=timezone.utc)
     })
     print("New customer registered successfully. Customer ID:", result.inserted_id)
