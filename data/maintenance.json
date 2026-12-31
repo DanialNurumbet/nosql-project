@@ -1,0 +1,827 @@
+[
+  {
+    "_id": "MA-00001",
+    "carId": "CAR-006",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-01-05T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "75000"
+    }
+  },
+  {
+    "_id": "MA-00002",
+    "carId": "CAR-037",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-01-09T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "16000"
+    }
+  },
+  {
+    "_id": "MA-00003",
+    "carId": "CAR-024",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-01-13T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "86000"
+    }
+  },
+  {
+    "_id": "MA-00004",
+    "carId": "CAR-023",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-01-17T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "67000"
+    }
+  },
+  {
+    "_id": "MA-00005",
+    "carId": "CAR-044",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-01-21T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "51000"
+    }
+  },
+  {
+    "_id": "MA-00006",
+    "carId": "CAR-040",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-01-25T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "40000"
+    }
+  },
+  {
+    "_id": "MA-00007",
+    "carId": "CAR-011",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-01-29T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "43000"
+    }
+  },
+  {
+    "_id": "MA-00008",
+    "carId": "CAR-042",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-02-02T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "10000"
+    }
+  },
+  {
+    "_id": "MA-00009",
+    "carId": "CAR-045",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-02-06T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "72000"
+    }
+  },
+  {
+    "_id": "MA-00010",
+    "carId": "CAR-033",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-02-10T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "7000"
+    }
+  },
+  {
+    "_id": "MA-00011",
+    "carId": "CAR-029",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-02-14T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "MA-00012",
+    "carId": "CAR-047",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-02-18T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "53000"
+    }
+  },
+  {
+    "_id": "MA-00013",
+    "carId": "CAR-010",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-02-22T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "71000"
+    }
+  },
+  {
+    "_id": "MA-00014",
+    "carId": "CAR-034",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-02-26T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "74000"
+    }
+  },
+  {
+    "_id": "MA-00015",
+    "carId": "CAR-009",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-03-02T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "41000"
+    }
+  },
+  {
+    "_id": "MA-00016",
+    "carId": "CAR-044",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-03-06T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "76000"
+    }
+  },
+  {
+    "_id": "MA-00017",
+    "carId": "CAR-002",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-03-10T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "45000"
+    }
+  },
+  {
+    "_id": "MA-00018",
+    "carId": "CAR-046",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-03-14T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "52000"
+    }
+  },
+  {
+    "_id": "MA-00019",
+    "carId": "CAR-005",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-03-18T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "54000"
+    }
+  },
+  {
+    "_id": "MA-00020",
+    "carId": "CAR-044",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-03-22T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "13000"
+    }
+  },
+  {
+    "_id": "MA-00021",
+    "carId": "CAR-009",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-03-26T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "7000"
+    }
+  },
+  {
+    "_id": "MA-00022",
+    "carId": "CAR-030",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-03-30T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "77000"
+    }
+  },
+  {
+    "_id": "MA-00023",
+    "carId": "CAR-014",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-04-03T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "38000"
+    }
+  },
+  {
+    "_id": "MA-00024",
+    "carId": "CAR-005",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-04-07T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "MA-00025",
+    "carId": "CAR-007",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-04-11T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "54000"
+    }
+  },
+  {
+    "_id": "MA-00026",
+    "carId": "CAR-014",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-04-15T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "21000"
+    }
+  },
+  {
+    "_id": "MA-00027",
+    "carId": "CAR-042",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-04-19T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "13000"
+    }
+  },
+  {
+    "_id": "MA-00028",
+    "carId": "CAR-002",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-04-23T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "10000"
+    }
+  },
+  {
+    "_id": "MA-00029",
+    "carId": "CAR-043",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-04-27T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "43000"
+    }
+  },
+  {
+    "_id": "MA-00030",
+    "carId": "CAR-017",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-05-01T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "13000"
+    }
+  },
+  {
+    "_id": "MA-00031",
+    "carId": "CAR-010",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-05-05T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "54000"
+    }
+  },
+  {
+    "_id": "MA-00032",
+    "carId": "CAR-005",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-05-09T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "7000"
+    }
+  },
+  {
+    "_id": "MA-00033",
+    "carId": "CAR-042",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-05-13T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "MA-00034",
+    "carId": "CAR-050",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-05-17T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "64000"
+    }
+  },
+  {
+    "_id": "MA-00035",
+    "carId": "CAR-006",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-05-21T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "44000"
+    }
+  },
+  {
+    "_id": "MA-00036",
+    "carId": "CAR-004",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-05-25T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "48000"
+    }
+  },
+  {
+    "_id": "MA-00037",
+    "carId": "CAR-021",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-05-29T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "42000"
+    }
+  },
+  {
+    "_id": "MA-00038",
+    "carId": "CAR-014",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-06-02T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "53000"
+    }
+  },
+  {
+    "_id": "MA-00039",
+    "carId": "CAR-016",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-06-06T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "MA-00040",
+    "carId": "CAR-008",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-06-10T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "64000"
+    }
+  },
+  {
+    "_id": "MA-00041",
+    "carId": "CAR-040",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-06-14T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "74000"
+    }
+  },
+  {
+    "_id": "MA-00042",
+    "carId": "CAR-026",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-06-18T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "36000"
+    }
+  },
+  {
+    "_id": "MA-00043",
+    "carId": "CAR-037",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-06-22T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "82000"
+    }
+  },
+  {
+    "_id": "MA-00044",
+    "carId": "CAR-010",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-06-26T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "72000"
+    }
+  },
+  {
+    "_id": "MA-00045",
+    "carId": "CAR-036",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-06-30T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "54000"
+    }
+  },
+  {
+    "_id": "MA-00046",
+    "carId": "CAR-012",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-07-04T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "58000"
+    }
+  },
+  {
+    "_id": "MA-00047",
+    "carId": "CAR-050",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-07-08T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "48000"
+    }
+  },
+  {
+    "_id": "MA-00048",
+    "carId": "CAR-010",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-07-12T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "50000"
+    }
+  },
+  {
+    "_id": "MA-00049",
+    "carId": "CAR-032",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-07-16T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "66000"
+    }
+  },
+  {
+    "_id": "MA-00050",
+    "carId": "CAR-018",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-07-20T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "76000"
+    }
+  },
+  {
+    "_id": "MA-00051",
+    "carId": "CAR-003",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-07-24T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "27000"
+    }
+  },
+  {
+    "_id": "MA-00052",
+    "carId": "CAR-037",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-07-28T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "59000"
+    }
+  },
+  {
+    "_id": "MA-00053",
+    "carId": "CAR-050",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "24000"
+    }
+  },
+  {
+    "_id": "MA-00054",
+    "carId": "CAR-047",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-08-05T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "44000"
+    }
+  },
+  {
+    "_id": "MA-00055",
+    "carId": "CAR-039",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-08-09T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "7000"
+    }
+  },
+  {
+    "_id": "MA-00056",
+    "carId": "CAR-027",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-08-13T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "17000"
+    }
+  },
+  {
+    "_id": "MA-00057",
+    "carId": "CAR-036",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-08-17T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "7000"
+    }
+  },
+  {
+    "_id": "MA-00058",
+    "carId": "CAR-035",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-08-21T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "25000"
+    }
+  },
+  {
+    "_id": "MA-00059",
+    "carId": "CAR-035",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-08-25T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "88000"
+    }
+  },
+  {
+    "_id": "MA-00060",
+    "carId": "CAR-008",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-08-29T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "5000"
+    }
+  },
+  {
+    "_id": "MA-00061",
+    "carId": "CAR-012",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-09-02T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "75000"
+    }
+  },
+  {
+    "_id": "MA-00062",
+    "carId": "CAR-035",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-09-06T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "35000"
+    }
+  },
+  {
+    "_id": "MA-00063",
+    "carId": "CAR-044",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-09-10T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "64000"
+    }
+  },
+  {
+    "_id": "MA-00064",
+    "carId": "CAR-039",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "22000"
+    }
+  },
+  {
+    "_id": "MA-00065",
+    "carId": "CAR-033",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-09-18T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "47000"
+    }
+  },
+  {
+    "_id": "MA-00066",
+    "carId": "CAR-003",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-09-22T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "85000"
+    }
+  },
+  {
+    "_id": "MA-00067",
+    "carId": "CAR-015",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-09-26T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "47000"
+    }
+  },
+  {
+    "_id": "MA-00068",
+    "carId": "CAR-033",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-09-30T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "75000"
+    }
+  },
+  {
+    "_id": "MA-00069",
+    "carId": "CAR-026",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-10-04T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "72000"
+    }
+  },
+  {
+    "_id": "MA-00070",
+    "carId": "CAR-017",
+    "serviceType": "inspection",
+    "serviceDate": {
+      "$date": "2026-10-08T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "63000"
+    }
+  },
+  {
+    "_id": "MA-00071",
+    "carId": "CAR-028",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-10-12T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "79000"
+    }
+  },
+  {
+    "_id": "MA-00072",
+    "carId": "CAR-035",
+    "serviceType": "tire_change",
+    "serviceDate": {
+      "$date": "2026-10-16T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "47000"
+    }
+  },
+  {
+    "_id": "MA-00073",
+    "carId": "CAR-003",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-10-20T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "59000"
+    }
+  },
+  {
+    "_id": "MA-00074",
+    "carId": "CAR-007",
+    "serviceType": "repair",
+    "serviceDate": {
+      "$date": "2026-10-24T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "90000"
+    }
+  },
+  {
+    "_id": "MA-00075",
+    "carId": "CAR-044",
+    "serviceType": "oil_change",
+    "serviceDate": {
+      "$date": "2026-10-28T00:00:00Z"
+    },
+    "cost": {
+      "$numberInt": "33000"
+    }
+  }
+]

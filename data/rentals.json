@@ -1,0 +1,6602 @@
+[
+  {
+    "_id": "RE-00001",
+    "customerId": "CU-0042",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-04-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "204000"
+    }
+  },
+  {
+    "_id": "RE-00002",
+    "customerId": "CU-0042",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-035",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-05-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-19T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "85000"
+    }
+  },
+  {
+    "_id": "RE-00003",
+    "customerId": "CU-0042",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-033",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-05-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-29T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "64000"
+    }
+  },
+  {
+    "_id": "RE-00004",
+    "customerId": "CU-0042",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-12-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00005",
+    "customerId": "CU-0042",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-08-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-07T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "104000"
+    }
+  },
+  {
+    "_id": "RE-00006",
+    "customerId": "CU-0042",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-01-29T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-05T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "112000"
+    }
+  },
+  {
+    "_id": "RE-00007",
+    "customerId": "CU-0038",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-028",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00008",
+    "customerId": "CU-0148",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-019",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-03-12T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00009",
+    "customerId": "CU-0071",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-06-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00010",
+    "customerId": "CU-0038",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-029",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-01-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00011",
+    "customerId": "CU-0078",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-010",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-08-26T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-29T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "51000"
+    }
+  },
+  {
+    "_id": "RE-00012",
+    "customerId": "CU-0102",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-007",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-04-12T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-17T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "65000"
+    }
+  },
+  {
+    "_id": "RE-00013",
+    "customerId": "CU-0143",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-06-11T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "238000"
+    }
+  },
+  {
+    "_id": "RE-00014",
+    "customerId": "CU-0059",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-037",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-02-15T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "78000"
+    }
+  },
+  {
+    "_id": "RE-00015",
+    "customerId": "CU-0024",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-04-12T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-17T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00016",
+    "customerId": "CU-0127",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-015",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-03-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00017",
+    "customerId": "CU-0044",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-08-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-30T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "250000"
+    }
+  },
+  {
+    "_id": "RE-00018",
+    "customerId": "CU-0069",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-043",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-10-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-16T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "112000"
+    }
+  },
+  {
+    "_id": "RE-00019",
+    "customerId": "CU-0005",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-019",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-02-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00020",
+    "customerId": "CU-0138",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-04-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-20T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "156000"
+    }
+  },
+  {
+    "_id": "RE-00021",
+    "customerId": "CU-0019",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-04-05T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "119000"
+    }
+  },
+  {
+    "_id": "RE-00022",
+    "customerId": "CU-0084",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-013",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-06-13T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-17T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "104000"
+    }
+  },
+  {
+    "_id": "RE-00023",
+    "customerId": "CU-0027",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-035",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-11-26T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-01T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "85000"
+    }
+  },
+  {
+    "_id": "RE-00024",
+    "customerId": "CU-0089",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-021",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-01-22T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-29T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "350000"
+    }
+  },
+  {
+    "_id": "RE-00025",
+    "customerId": "CU-0060",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-03-20T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-27T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "119000"
+    }
+  },
+  {
+    "_id": "RE-00026",
+    "customerId": "CU-0006",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-042",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-10-18T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-25T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "91000"
+    }
+  },
+  {
+    "_id": "RE-00027",
+    "customerId": "CU-0131",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-07-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-07T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "85000"
+    }
+  },
+  {
+    "_id": "RE-00028",
+    "customerId": "CU-0081",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-009",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-09-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00029",
+    "customerId": "CU-0144",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-06-05T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "16000"
+    }
+  },
+  {
+    "_id": "RE-00030",
+    "customerId": "CU-0112",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-03-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00031",
+    "customerId": "CU-0014",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-10-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-24T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00032",
+    "customerId": "CU-0090",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-048",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-11-27T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-02T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00033",
+    "customerId": "CU-0112",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-015",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-03-24T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-27T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00034",
+    "customerId": "CU-0111",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-042",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-07-26T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-27T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "13000"
+    }
+  },
+  {
+    "_id": "RE-00035",
+    "customerId": "CU-0033",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-046",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-03-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "52000"
+    }
+  },
+  {
+    "_id": "RE-00036",
+    "customerId": "CU-0015",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-09-11T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "182000"
+    }
+  },
+  {
+    "_id": "RE-00037",
+    "customerId": "CU-0090",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-014",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "140000"
+    }
+  },
+  {
+    "_id": "RE-00038",
+    "customerId": "CU-0053",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-032",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-09-22T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "50000"
+    }
+  },
+  {
+    "_id": "RE-00039",
+    "customerId": "CU-0053",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-036",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-10-05T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00040",
+    "customerId": "CU-0066",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-010",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-04-19T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-25T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00041",
+    "customerId": "CU-0096",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-012",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-09-29T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00042",
+    "customerId": "CU-0014",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-010",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-08-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "85000"
+    }
+  },
+  {
+    "_id": "RE-00043",
+    "customerId": "CU-0001",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-06-19T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-21T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00044",
+    "customerId": "CU-0067",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-007",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "65000"
+    }
+  },
+  {
+    "_id": "RE-00045",
+    "customerId": "CU-0050",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-09-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-26T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00046",
+    "customerId": "CU-0114",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-047",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-06-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-25T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "32000"
+    }
+  },
+  {
+    "_id": "RE-00047",
+    "customerId": "CU-0093",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-031",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00048",
+    "customerId": "CU-0091",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-06-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "120000"
+    }
+  },
+  {
+    "_id": "RE-00049",
+    "customerId": "CU-0136",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-07-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-21T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "136000"
+    }
+  },
+  {
+    "_id": "RE-00050",
+    "customerId": "CU-0122",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-027",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-03T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00051",
+    "customerId": "CU-0089",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-047",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-10-29T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00052",
+    "customerId": "CU-0026",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-10-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00053",
+    "customerId": "CU-0005",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-037",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-10-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "104000"
+    }
+  },
+  {
+    "_id": "RE-00054",
+    "customerId": "CU-0099",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-023",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-06-04T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00055",
+    "customerId": "CU-0131",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-09-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "26000"
+    }
+  },
+  {
+    "_id": "RE-00056",
+    "customerId": "CU-0095",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-031",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-09-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00057",
+    "customerId": "CU-0098",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-04-01T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "51000"
+    }
+  },
+  {
+    "_id": "RE-00058",
+    "customerId": "CU-0146",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-09-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "112000"
+    }
+  },
+  {
+    "_id": "RE-00059",
+    "customerId": "CU-0032",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-032",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-03-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-07T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "250000"
+    }
+  },
+  {
+    "_id": "RE-00060",
+    "customerId": "CU-0058",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-08-29T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-02T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "136000"
+    }
+  },
+  {
+    "_id": "RE-00061",
+    "customerId": "CU-0074",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-047",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-03-29T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-31T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "32000"
+    }
+  },
+  {
+    "_id": "RE-00062",
+    "customerId": "CU-0077",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-17T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00063",
+    "customerId": "CU-0040",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-011",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-06-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-17T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "91000"
+    }
+  },
+  {
+    "_id": "RE-00064",
+    "customerId": "CU-0143",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-11-04T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "200000"
+    }
+  },
+  {
+    "_id": "RE-00065",
+    "customerId": "CU-0025",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-014",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-10-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00066",
+    "customerId": "CU-0077",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-007",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-10-22T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "13000"
+    }
+  },
+  {
+    "_id": "RE-00067",
+    "customerId": "CU-0149",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-06-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00068",
+    "customerId": "CU-0150",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-014",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-01-24T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-29T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00069",
+    "customerId": "CU-0098",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-030",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-10-07T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "112000"
+    }
+  },
+  {
+    "_id": "RE-00070",
+    "customerId": "CU-0063",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-05-13T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-19T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "204000"
+    }
+  },
+  {
+    "_id": "RE-00071",
+    "customerId": "CU-0097",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-01-28T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-31T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00072",
+    "customerId": "CU-0113",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-044",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-06-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "238000"
+    }
+  },
+  {
+    "_id": "RE-00073",
+    "customerId": "CU-0044",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-026",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-06-16T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00074",
+    "customerId": "CU-0036",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-043",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-11-22T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "16000"
+    }
+  },
+  {
+    "_id": "RE-00075",
+    "customerId": "CU-0040",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-05-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-24T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "26000"
+    }
+  },
+  {
+    "_id": "RE-00076",
+    "customerId": "CU-0105",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-046",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-11-07T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "65000"
+    }
+  },
+  {
+    "_id": "RE-00077",
+    "customerId": "CU-0100",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-016",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-09-16T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-20T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "200000"
+    }
+  },
+  {
+    "_id": "RE-00078",
+    "customerId": "CU-0047",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-01-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00079",
+    "customerId": "CU-0013",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-019",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-08-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00080",
+    "customerId": "CU-0101",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-033",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-03-18T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-24T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "96000"
+    }
+  },
+  {
+    "_id": "RE-00081",
+    "customerId": "CU-0099",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-009",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-10-27T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-30T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00082",
+    "customerId": "CU-0129",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-11-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00083",
+    "customerId": "CU-0086",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-016",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-06-04T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00084",
+    "customerId": "CU-0054",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-036",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-03-18T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-22T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00085",
+    "customerId": "CU-0139",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00086",
+    "customerId": "CU-0055",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-012",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-09-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00087",
+    "customerId": "CU-0060",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-030",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-12-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-16T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "96000"
+    }
+  },
+  {
+    "_id": "RE-00088",
+    "customerId": "CU-0122",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-12-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "140000"
+    }
+  },
+  {
+    "_id": "RE-00089",
+    "customerId": "CU-0006",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-011",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-03-13T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-19T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "78000"
+    }
+  },
+  {
+    "_id": "RE-00090",
+    "customerId": "CU-0100",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-020",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-04-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00091",
+    "customerId": "CU-0074",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-008",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-07-31T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00092",
+    "customerId": "CU-0125",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-013",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-11-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-22T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "26000"
+    }
+  },
+  {
+    "_id": "RE-00093",
+    "customerId": "CU-0044",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-035",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-09-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "17000"
+    }
+  },
+  {
+    "_id": "RE-00094",
+    "customerId": "CU-0058",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-06-16T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-17T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00095",
+    "customerId": "CU-0110",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-040",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "39000"
+    }
+  },
+  {
+    "_id": "RE-00096",
+    "customerId": "CU-0034",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-014",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-05-28T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-31T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00097",
+    "customerId": "CU-0083",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-026",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-02-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00098",
+    "customerId": "CU-0044",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-029",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-20T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00099",
+    "customerId": "CU-0120",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-022",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-02-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "17000"
+    }
+  },
+  {
+    "_id": "RE-00100",
+    "customerId": "CU-0069",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-019",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-02-28T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-01T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00101",
+    "customerId": "CU-0124",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-040",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-02-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-03T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "78000"
+    }
+  },
+  {
+    "_id": "RE-00102",
+    "customerId": "CU-0122",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-023",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-12-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "32000"
+    }
+  },
+  {
+    "_id": "RE-00103",
+    "customerId": "CU-0100",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-01-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00104",
+    "customerId": "CU-0077",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-031",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-04-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-24T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00105",
+    "customerId": "CU-0083",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-031",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-15T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "120000"
+    }
+  },
+  {
+    "_id": "RE-00106",
+    "customerId": "CU-0003",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-020",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-10-15T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-17T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00107",
+    "customerId": "CU-0056",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-048",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "32000"
+    }
+  },
+  {
+    "_id": "RE-00108",
+    "customerId": "CU-0008",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-09-07T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "104000"
+    }
+  },
+  {
+    "_id": "RE-00109",
+    "customerId": "CU-0072",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-029",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-08-20T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-24T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00110",
+    "customerId": "CU-0051",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-05-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00111",
+    "customerId": "CU-0018",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-09-27T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "112000"
+    }
+  },
+  {
+    "_id": "RE-00112",
+    "customerId": "CU-0019",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-05-15T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-22T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "119000"
+    }
+  },
+  {
+    "_id": "RE-00113",
+    "customerId": "CU-0018",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-11-24T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-30T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "204000"
+    }
+  },
+  {
+    "_id": "RE-00114",
+    "customerId": "CU-0099",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-04-24T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-30T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "156000"
+    }
+  },
+  {
+    "_id": "RE-00115",
+    "customerId": "CU-0068",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-05-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-19T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "40000"
+    }
+  },
+  {
+    "_id": "RE-00116",
+    "customerId": "CU-0067",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-07-27T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00117",
+    "customerId": "CU-0022",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-016",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-04-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "300000"
+    }
+  },
+  {
+    "_id": "RE-00118",
+    "customerId": "CU-0001",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-032",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-30T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "350000"
+    }
+  },
+  {
+    "_id": "RE-00119",
+    "customerId": "CU-0060",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-006",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-02-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-20T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "300000"
+    }
+  },
+  {
+    "_id": "RE-00120",
+    "customerId": "CU-0062",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-039",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-02-26T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-27T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00121",
+    "customerId": "CU-0141",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-10-24T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-30T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "156000"
+    }
+  },
+  {
+    "_id": "RE-00122",
+    "customerId": "CU-0101",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-025",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-10-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "300000"
+    }
+  },
+  {
+    "_id": "RE-00123",
+    "customerId": "CU-0134",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-05-05T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00124",
+    "customerId": "CU-0106",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-02-24T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-27T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00125",
+    "customerId": "CU-0080",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-048",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-11-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "32000"
+    }
+  },
+  {
+    "_id": "RE-00126",
+    "customerId": "CU-0126",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-06-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "78000"
+    }
+  },
+  {
+    "_id": "RE-00127",
+    "customerId": "CU-0124",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-007",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-10-29T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-30T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "13000"
+    }
+  },
+  {
+    "_id": "RE-00128",
+    "customerId": "CU-0078",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-05-11T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-15T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "104000"
+    }
+  },
+  {
+    "_id": "RE-00129",
+    "customerId": "CU-0047",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-07-30T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00130",
+    "customerId": "CU-0030",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-12-13T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-15T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00131",
+    "customerId": "CU-0053",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-024",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-10-22T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-25T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "48000"
+    }
+  },
+  {
+    "_id": "RE-00132",
+    "customerId": "CU-0089",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-03-16T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-22T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "120000"
+    }
+  },
+  {
+    "_id": "RE-00133",
+    "customerId": "CU-0026",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-011",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-07-15T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-16T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "13000"
+    }
+  },
+  {
+    "_id": "RE-00134",
+    "customerId": "CU-0074",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-08-22T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "120000"
+    }
+  },
+  {
+    "_id": "RE-00135",
+    "customerId": "CU-0126",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-10-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "40000"
+    }
+  },
+  {
+    "_id": "RE-00136",
+    "customerId": "CU-0076",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-01-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "26000"
+    }
+  },
+  {
+    "_id": "RE-00137",
+    "customerId": "CU-0020",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-05-07T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "64000"
+    }
+  },
+  {
+    "_id": "RE-00138",
+    "customerId": "CU-0132",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-039",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-12-01T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-02T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00139",
+    "customerId": "CU-0106",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-038",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-06-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "204000"
+    }
+  },
+  {
+    "_id": "RE-00140",
+    "customerId": "CU-0083",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-046",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-07-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "65000"
+    }
+  },
+  {
+    "_id": "RE-00141",
+    "customerId": "CU-0146",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-04-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-04T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "52000"
+    }
+  },
+  {
+    "_id": "RE-00142",
+    "customerId": "CU-0049",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-010",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-05-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "51000"
+    }
+  },
+  {
+    "_id": "RE-00143",
+    "customerId": "CU-0109",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-016",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-08-12T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-19T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "350000"
+    }
+  },
+  {
+    "_id": "RE-00144",
+    "customerId": "CU-0030",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-009",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-01-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-17T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00145",
+    "customerId": "CU-0093",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-02-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-20T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "51000"
+    }
+  },
+  {
+    "_id": "RE-00146",
+    "customerId": "CU-0092",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-025",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-04-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "250000"
+    }
+  },
+  {
+    "_id": "RE-00147",
+    "customerId": "CU-0034",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-037",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-01-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-26T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "26000"
+    }
+  },
+  {
+    "_id": "RE-00148",
+    "customerId": "CU-0104",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-014",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-05-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00149",
+    "customerId": "CU-0041",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-010",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-08-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-26T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "51000"
+    }
+  },
+  {
+    "_id": "RE-00150",
+    "customerId": "CU-0050",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-05-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-25T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00151",
+    "customerId": "CU-0074",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-027",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-10-31T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "204000"
+    }
+  },
+  {
+    "_id": "RE-00152",
+    "customerId": "CU-0138",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-04-28T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-01T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "48000"
+    }
+  },
+  {
+    "_id": "RE-00153",
+    "customerId": "CU-0014",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-014",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-09-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-15T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "140000"
+    }
+  },
+  {
+    "_id": "RE-00154",
+    "customerId": "CU-0007",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-038",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-10-28T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-29T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00155",
+    "customerId": "CU-0067",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-006",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-09-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "300000"
+    }
+  },
+  {
+    "_id": "RE-00156",
+    "customerId": "CU-0044",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-021",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-09-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-27T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "300000"
+    }
+  },
+  {
+    "_id": "RE-00157",
+    "customerId": "CU-0062",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-042",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-05-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "65000"
+    }
+  },
+  {
+    "_id": "RE-00158",
+    "customerId": "CU-0070",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-023",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-04-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-25T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "32000"
+    }
+  },
+  {
+    "_id": "RE-00159",
+    "customerId": "CU-0070",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-08-04T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "40000"
+    }
+  },
+  {
+    "_id": "RE-00160",
+    "customerId": "CU-0006",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-015",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-09-07T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "140000"
+    }
+  },
+  {
+    "_id": "RE-00161",
+    "customerId": "CU-0026",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-11-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-22T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "26000"
+    }
+  },
+  {
+    "_id": "RE-00162",
+    "customerId": "CU-0125",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-025",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-02-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-01T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "300000"
+    }
+  },
+  {
+    "_id": "RE-00163",
+    "customerId": "CU-0065",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-028",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-05-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-26T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "85000"
+    }
+  },
+  {
+    "_id": "RE-00164",
+    "customerId": "CU-0071",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-011",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-03-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-30T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "91000"
+    }
+  },
+  {
+    "_id": "RE-00165",
+    "customerId": "CU-0090",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-043",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-08-18T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-20T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "32000"
+    }
+  },
+  {
+    "_id": "RE-00166",
+    "customerId": "CU-0004",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-06-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-26T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "17000"
+    }
+  },
+  {
+    "_id": "RE-00167",
+    "customerId": "CU-0087",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-10-07T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00168",
+    "customerId": "CU-0069",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-08-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-31T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "96000"
+    }
+  },
+  {
+    "_id": "RE-00169",
+    "customerId": "CU-0139",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-045",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-08-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-19T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "65000"
+    }
+  },
+  {
+    "_id": "RE-00170",
+    "customerId": "CU-0053",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-029",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-07-19T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-21T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00171",
+    "customerId": "CU-0146",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-014",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-04-05T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "120000"
+    }
+  },
+  {
+    "_id": "RE-00172",
+    "customerId": "CU-0088",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-12-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-05T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00173",
+    "customerId": "CU-0069",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-046",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-01-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "65000"
+    }
+  },
+  {
+    "_id": "RE-00174",
+    "customerId": "CU-0093",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-010",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-01-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-27T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00175",
+    "customerId": "CU-0048",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-034",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-05-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "120000"
+    }
+  },
+  {
+    "_id": "RE-00176",
+    "customerId": "CU-0016",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-015",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00177",
+    "customerId": "CU-0109",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "238000"
+    }
+  },
+  {
+    "_id": "RE-00178",
+    "customerId": "CU-0020",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-012",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-03-24T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-31T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "140000"
+    }
+  },
+  {
+    "_id": "RE-00179",
+    "customerId": "CU-0142",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-045",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-04-19T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-21T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "26000"
+    }
+  },
+  {
+    "_id": "RE-00180",
+    "customerId": "CU-0077",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-019",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-03-07T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00181",
+    "customerId": "CU-0022",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-007",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-03-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-24T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "91000"
+    }
+  },
+  {
+    "_id": "RE-00182",
+    "customerId": "CU-0095",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-03-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "112000"
+    }
+  },
+  {
+    "_id": "RE-00183",
+    "customerId": "CU-0098",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-06-20T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-26T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "300000"
+    }
+  },
+  {
+    "_id": "RE-00184",
+    "customerId": "CU-0145",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-09-13T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-17T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00185",
+    "customerId": "CU-0102",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-048",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-06-15T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-20T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00186",
+    "customerId": "CU-0068",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-048",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-05-04T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "32000"
+    }
+  },
+  {
+    "_id": "RE-00187",
+    "customerId": "CU-0023",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-06-12T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00188",
+    "customerId": "CU-0078",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-043",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-09-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-30T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00189",
+    "customerId": "CU-0034",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-019",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-09-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-29T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "120000"
+    }
+  },
+  {
+    "_id": "RE-00190",
+    "customerId": "CU-0022",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-02-16T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-22T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "96000"
+    }
+  },
+  {
+    "_id": "RE-00191",
+    "customerId": "CU-0078",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-06-07T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "85000"
+    }
+  },
+  {
+    "_id": "RE-00192",
+    "customerId": "CU-0097",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-035",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-05-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-26T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "17000"
+    }
+  },
+  {
+    "_id": "RE-00193",
+    "customerId": "CU-0021",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-007",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-08-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-31T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "78000"
+    }
+  },
+  {
+    "_id": "RE-00194",
+    "customerId": "CU-0087",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-041",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-03-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "78000"
+    }
+  },
+  {
+    "_id": "RE-00195",
+    "customerId": "CU-0070",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-046",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-11-22T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-25T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "39000"
+    }
+  },
+  {
+    "_id": "RE-00196",
+    "customerId": "CU-0126",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-029",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-10-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-03T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "17000"
+    }
+  },
+  {
+    "_id": "RE-00197",
+    "customerId": "CU-0101",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-023",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-01-04T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-05T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "16000"
+    }
+  },
+  {
+    "_id": "RE-00198",
+    "customerId": "CU-0030",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-030",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-11-19T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "64000"
+    }
+  },
+  {
+    "_id": "RE-00199",
+    "customerId": "CU-0139",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-034",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-03-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00200",
+    "customerId": "CU-0139",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-041",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-10-04T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "26000"
+    }
+  },
+  {
+    "_id": "RE-00201",
+    "customerId": "CU-0110",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-026",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-01-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-15T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00202",
+    "customerId": "CU-0101",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-007",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-02-07T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "52000"
+    }
+  },
+  {
+    "_id": "RE-00203",
+    "customerId": "CU-0026",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-024",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-12-12T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "96000"
+    }
+  },
+  {
+    "_id": "RE-00204",
+    "customerId": "CU-0115",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-021",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-05-12T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "50000"
+    }
+  },
+  {
+    "_id": "RE-00205",
+    "customerId": "CU-0138",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-025",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-09-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-07T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "250000"
+    }
+  },
+  {
+    "_id": "RE-00206",
+    "customerId": "CU-0015",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-07-11T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00207",
+    "customerId": "CU-0123",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-04-16T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-21T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "85000"
+    }
+  },
+  {
+    "_id": "RE-00208",
+    "customerId": "CU-0031",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-039",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-03-30T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-31T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00209",
+    "customerId": "CU-0143",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-031",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-08-12T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00210",
+    "customerId": "CU-0068",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-034",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-09-16T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "40000"
+    }
+  },
+  {
+    "_id": "RE-00211",
+    "customerId": "CU-0017",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-019",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-08-18T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-22T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00212",
+    "customerId": "CU-0048",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-11-15T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-22T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "140000"
+    }
+  },
+  {
+    "_id": "RE-00213",
+    "customerId": "CU-0132",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-022",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-09-01T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-03T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00214",
+    "customerId": "CU-0031",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-022",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-10-16T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-20T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00215",
+    "customerId": "CU-0032",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-07-29T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00216",
+    "customerId": "CU-0044",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-06-19T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-21T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00217",
+    "customerId": "CU-0081",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-042",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-11-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-16T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "78000"
+    }
+  },
+  {
+    "_id": "RE-00218",
+    "customerId": "CU-0144",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-01-27T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-29T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "52000"
+    }
+  },
+  {
+    "_id": "RE-00219",
+    "customerId": "CU-0096",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-030",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-12-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "16000"
+    }
+  },
+  {
+    "_id": "RE-00220",
+    "customerId": "CU-0065",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-06-28T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-29T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "17000"
+    }
+  },
+  {
+    "_id": "RE-00221",
+    "customerId": "CU-0093",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-10-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-31T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "96000"
+    }
+  },
+  {
+    "_id": "RE-00222",
+    "customerId": "CU-0084",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-01-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "150000"
+    }
+  },
+  {
+    "_id": "RE-00223",
+    "customerId": "CU-0001",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-032",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-07-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "150000"
+    }
+  },
+  {
+    "_id": "RE-00224",
+    "customerId": "CU-0095",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-037",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "104000"
+    }
+  },
+  {
+    "_id": "RE-00225",
+    "customerId": "CU-0003",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-009",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-07-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-27T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00226",
+    "customerId": "CU-0114",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-015",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-02-15T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-17T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "40000"
+    }
+  },
+  {
+    "_id": "RE-00227",
+    "customerId": "CU-0054",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-03-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-15T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "85000"
+    }
+  },
+  {
+    "_id": "RE-00228",
+    "customerId": "CU-0045",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-046",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-07-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "39000"
+    }
+  },
+  {
+    "_id": "RE-00229",
+    "customerId": "CU-0094",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-038",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-02-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-16T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "238000"
+    }
+  },
+  {
+    "_id": "RE-00230",
+    "customerId": "CU-0079",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-045",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-04-26T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-02T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "78000"
+    }
+  },
+  {
+    "_id": "RE-00231",
+    "customerId": "CU-0017",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-02-11T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00232",
+    "customerId": "CU-0025",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-032",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-06-30T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-02T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00233",
+    "customerId": "CU-0083",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-033",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-08-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "32000"
+    }
+  },
+  {
+    "_id": "RE-00234",
+    "customerId": "CU-0061",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-032",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-05-24T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-26T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00235",
+    "customerId": "CU-0034",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-03-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  },
+  {
+    "_id": "RE-00236",
+    "customerId": "CU-0049",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-02-28T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-07T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "238000"
+    }
+  },
+  {
+    "_id": "RE-00237",
+    "customerId": "CU-0002",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-017",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-06-19T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "52000"
+    }
+  },
+  {
+    "_id": "RE-00238",
+    "customerId": "CU-0130",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-12-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "250000"
+    }
+  },
+  {
+    "_id": "RE-00239",
+    "customerId": "CU-0055",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-030",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-05-29T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-03T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00240",
+    "customerId": "CU-0088",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-029",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-05-05T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "17000"
+    }
+  },
+  {
+    "_id": "RE-00241",
+    "customerId": "CU-0078",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-041",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-08-14T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-21T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "91000"
+    }
+  },
+  {
+    "_id": "RE-00242",
+    "customerId": "CU-0011",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-012",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "140000"
+    }
+  },
+  {
+    "_id": "RE-00243",
+    "customerId": "CU-0102",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-08-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "51000"
+    }
+  },
+  {
+    "_id": "RE-00244",
+    "customerId": "CU-0039",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-024",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-08-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-07T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "64000"
+    }
+  },
+  {
+    "_id": "RE-00245",
+    "customerId": "CU-0064",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-07-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00246",
+    "customerId": "CU-0079",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-043",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-05-22T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "96000"
+    }
+  },
+  {
+    "_id": "RE-00247",
+    "customerId": "CU-0124",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-10-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "156000"
+    }
+  },
+  {
+    "_id": "RE-00248",
+    "customerId": "CU-0071",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-04-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "64000"
+    }
+  },
+  {
+    "_id": "RE-00249",
+    "customerId": "CU-0033",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-009",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-06-25T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-30T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00250",
+    "customerId": "CU-0141",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-013",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-10-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-10-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "52000"
+    }
+  },
+  {
+    "_id": "RE-00251",
+    "customerId": "CU-0085",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-016",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-06-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-20T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "150000"
+    }
+  },
+  {
+    "_id": "RE-00252",
+    "customerId": "CU-0001",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-044",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-02-19T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "136000"
+    }
+  },
+  {
+    "_id": "RE-00253",
+    "customerId": "CU-0093",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-07-29T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "150000"
+    }
+  },
+  {
+    "_id": "RE-00254",
+    "customerId": "CU-0052",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-027",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-01-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "204000"
+    }
+  },
+  {
+    "_id": "RE-00255",
+    "customerId": "CU-0024",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-007",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-03-02T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-03-03T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "13000"
+    }
+  },
+  {
+    "_id": "RE-00256",
+    "customerId": "CU-0010",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-017",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2026-06-04T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-06-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "91000"
+    }
+  },
+  {
+    "_id": "RE-00257",
+    "customerId": "CU-0045",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-12-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-12-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "51000"
+    }
+  },
+  {
+    "_id": "RE-00258",
+    "customerId": "CU-0079",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-01-20T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-01-21T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "26000"
+    }
+  },
+  {
+    "_id": "RE-00259",
+    "customerId": "CU-0043",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-020",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-02-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-02-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "51000"
+    }
+  },
+  {
+    "_id": "RE-00260",
+    "customerId": "CU-0059",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2026-09-16T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "238000"
+    }
+  },
+  {
+    "_id": "RE-00261",
+    "customerId": "CU-0100",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-021",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-07-15T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-16T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "50000"
+    }
+  },
+  {
+    "_id": "RE-00262",
+    "customerId": "CU-0140",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-026",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-04-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-25T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00263",
+    "customerId": "CU-0101",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-09-26T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "52000"
+    }
+  },
+  {
+    "_id": "RE-00264",
+    "customerId": "CU-0064",
+    "status": "cancelled",
+    "car": {
+      "carId": "CAR-006",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-04-13T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "50000"
+    }
+  },
+  {
+    "_id": "RE-00265",
+    "customerId": "CU-0072",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-009",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2026-08-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-08-11T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "20000"
+    }
+  },
+  {
+    "_id": "RE-00266",
+    "customerId": "CU-0070",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-033",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2026-05-11T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-05-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "16000"
+    }
+  },
+  {
+    "_id": "RE-00267",
+    "customerId": "CU-0118",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-09-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "200000"
+    }
+  },
+  {
+    "_id": "RE-00268",
+    "customerId": "CU-0080",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-006",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2026-04-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-04-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "100000"
+    }
+  },
+  {
+    "_id": "RE-00269",
+    "customerId": "CU-0105",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2026-07-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-07-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "78000"
+    }
+  },
+  {
+    "_id": "RE-00270",
+    "customerId": "CU-0058",
+    "status": "completed",
+    "car": {
+      "carId": "CAR-022",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2026-11-07T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00271",
+    "customerId": "CU-0082",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-044",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2027-03-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-19T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00272",
+    "customerId": "CU-0100",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2027-03-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "130000"
+    }
+  },
+  {
+    "_id": "RE-00273",
+    "customerId": "CU-0082",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2027-03-05T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-08T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "60000"
+    }
+  },
+  {
+    "_id": "RE-00274",
+    "customerId": "CU-0028",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-011",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2027-03-06T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "52000"
+    }
+  },
+  {
+    "_id": "RE-00275",
+    "customerId": "CU-0126",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2027-02-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-26T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "250000"
+    }
+  },
+  {
+    "_id": "RE-00276",
+    "customerId": "CU-0134",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-012",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2027-02-23T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-02T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "140000"
+    }
+  },
+  {
+    "_id": "RE-00277",
+    "customerId": "CU-0020",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-010",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2027-02-15T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "51000"
+    }
+  },
+  {
+    "_id": "RE-00278",
+    "customerId": "CU-0075",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-030",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2027-02-03T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "112000"
+    }
+  },
+  {
+    "_id": "RE-00279",
+    "customerId": "CU-0091",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-028",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2027-03-27T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "17000"
+    }
+  },
+  {
+    "_id": "RE-00280",
+    "customerId": "CU-0096",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-043",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2027-03-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "112000"
+    }
+  },
+  {
+    "_id": "RE-00281",
+    "customerId": "CU-0044",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-021",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2027-02-16T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-23T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "350000"
+    }
+  },
+  {
+    "_id": "RE-00282",
+    "customerId": "CU-0044",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-046",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2027-03-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-28T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "91000"
+    }
+  },
+  {
+    "_id": "RE-00283",
+    "customerId": "CU-0114",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-046",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2027-02-20T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-27T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "91000"
+    }
+  },
+  {
+    "_id": "RE-00284",
+    "customerId": "CU-0068",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-024",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2027-02-18T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-20T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "32000"
+    }
+  },
+  {
+    "_id": "RE-00285",
+    "customerId": "CU-0107",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-027",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2027-03-15T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-16T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00286",
+    "customerId": "CU-0027",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-042",
+      "brand": "Chevrolet",
+      "model": "Cobalt"
+    },
+    "startDate": {
+      "$date": "2027-02-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-22T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "13000"
+    },
+    "totalPrice": {
+      "$numberInt": "65000"
+    }
+  },
+  {
+    "_id": "RE-00287",
+    "customerId": "CU-0014",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-005",
+      "brand": "Hyundai",
+      "model": "Staria"
+    },
+    "startDate": {
+      "$date": "2027-02-04T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "34000"
+    },
+    "totalPrice": {
+      "$numberInt": "204000"
+    }
+  },
+  {
+    "_id": "RE-00288",
+    "customerId": "CU-0134",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-002",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2027-03-11T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "16000"
+    }
+  },
+  {
+    "_id": "RE-00289",
+    "customerId": "CU-0015",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2027-02-04T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-06T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "40000"
+    }
+  },
+  {
+    "_id": "RE-00290",
+    "customerId": "CU-0024",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2027-03-08T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-10T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "34000"
+    }
+  },
+  {
+    "_id": "RE-00291",
+    "customerId": "CU-0009",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-037",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2027-02-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-14T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "104000"
+    }
+  },
+  {
+    "_id": "RE-00292",
+    "customerId": "CU-0149",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-047",
+      "brand": "Volkswagen",
+      "model": "Golf"
+    },
+    "startDate": {
+      "$date": "2027-02-19T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-25T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "16000"
+    },
+    "totalPrice": {
+      "$numberInt": "96000"
+    }
+  },
+  {
+    "_id": "RE-00293",
+    "customerId": "CU-0116",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-019",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2027-02-21T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-25T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00294",
+    "customerId": "CU-0118",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-039",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2027-03-10T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-12T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "40000"
+    }
+  },
+  {
+    "_id": "RE-00295",
+    "customerId": "CU-0038",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-004",
+      "brand": "Toyota",
+      "model": "Camry"
+    },
+    "startDate": {
+      "$date": "2027-02-09T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-13T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "20000"
+    },
+    "totalPrice": {
+      "$numberInt": "80000"
+    }
+  },
+  {
+    "_id": "RE-00296",
+    "customerId": "CU-0028",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2027-03-17T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-18T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "50000"
+    }
+  },
+  {
+    "_id": "RE-00297",
+    "customerId": "CU-0030",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2027-03-20T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-03-24T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "68000"
+    }
+  },
+  {
+    "_id": "RE-00298",
+    "customerId": "CU-0109",
+    "status": "confirmed",
+    "car": {
+      "carId": "CAR-018",
+      "brand": "Toyota",
+      "model": "Land Cruiser"
+    },
+    "startDate": {
+      "$date": "2027-02-12T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-02-16T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "50000"
+    },
+    "totalPrice": {
+      "$numberInt": "200000"
+    }
+  },
+  {
+    "_id": "RE-00299",
+    "customerId": "CU-0101",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-001",
+      "brand": "Kia",
+      "model": "Sportage"
+    },
+    "startDate": {
+      "$date": "2027-03-26T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-04-01T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "26000"
+    },
+    "totalPrice": {
+      "$numberInt": "156000"
+    }
+  },
+  {
+    "_id": "RE-00300",
+    "customerId": "CU-0119",
+    "status": "requested",
+    "car": {
+      "carId": "CAR-010",
+      "brand": "Hyundai",
+      "model": "Elantra"
+    },
+    "startDate": {
+      "$date": "2027-03-27T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-04-02T00:00:00Z"
+    },
+    "pricePerDay": {
+      "$numberInt": "17000"
+    },
+    "totalPrice": {
+      "$numberInt": "102000"
+    }
+  }
+]

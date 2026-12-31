@@ -1,0 +1,37 @@
+[
+  {
+    "_id": "BR-001",
+    "name": "Almaty Central",
+    "city": "Almaty",
+    "address": "85 Abay Avenue",
+    "phone": "+77000000101"
+  },
+  {
+    "_id": "BR-002",
+    "name": "Astana Central",
+    "city": "Astana",
+    "address": "82 Abay Avenue",
+    "phone": "+70000000102"
+  },
+  {
+    "_id": "BR-003",
+    "name": "Shymkent Central",
+    "city": "Shymkent",
+    "address": "83 Abay Avenue",
+    "phone": "+70000000103"
+  },
+  {
+    "_id": "BR-004",
+    "name": "Karaganda Central",
+    "city": "Karaganda",
+    "address": "84 Abay Avenue",
+    "phone": "+70000000104"
+  },
+  {
+    "_id": "BR-005",
+    "name": "Aktobe Central",
+    "city": "Aktobe",
+    "address": "85 Abay Avenue",
+    "phone": "+70000000105"
+  }
+]
