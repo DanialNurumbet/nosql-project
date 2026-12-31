@@ -1,0 +1,29 @@
+@startuml
+left to right direction
+actor Customer as C
+actor Employee as E
+actor "Fleet Manager" as F
+rectangle "RentoCar" {
+  usecase "Search available cars\n(OP1)" as U1
+  usecase "View car details\n(OP2)" as U2
+  usecase "Create booking\n(OP3)" as U3
+  usecase "View rental history\n(OP4)" as U4
+  usecase "Update rental status\n(OP5)" as U5
+  usecase "Register customer\n(OP6)" as U6
+  usecase "Record maintenance\n(OP7)" as U7
+  usecase "View maintenance history\n(OP8)" as U8
+  usecase "Generate revenue reports\n(OP9)" as U9
+  usecase "Add or update cars\n(OP10)" as U10
+}
+C -- U1
+C -- U2
+C -- U3
+C -- U4
+E -- U5
+E -- U6
+E -- U7
+E -- U8
+U8 -- F
+U9 -- F
+U10 -- F
+@enduml
